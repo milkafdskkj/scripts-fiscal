@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Painel Fiscal - Atalhos
 // @namespace    fiscal04
-// @version      1.0.0
+// @version      1.0.1
 // @description  Aba lateral com atalhos para os sites em que os scripts do setor fiscal funcionam
 // @match        *://*/*
 // @updateURL    https://raw.githubusercontent.com/milkafdskkj/scripts-fiscal/main/painel-fiscal.user.js
