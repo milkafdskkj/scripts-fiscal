@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Painel Fiscal - Atalhos
 // @namespace    fiscal04
-// @version      1.0.1
+// @version      1.0.2
 // @description  Aba lateral com atalhos para os sites em que os scripts do setor fiscal funcionam
 // @match        *://*/*
 // @updateURL    https://raw.githubusercontent.com/milkafdskkj/scripts-fiscal/main/painel-fiscal.user.js
@@ -22,7 +22,7 @@
 
   // Para incluir um atalho: copie uma linha, troque os dados e aumente o @version.
   const ATALHOS = [
-    { nome: 'NF-e em Massa',            site: 'SEFAZ-GO',        url: 'https://nfeweb.sefaz.go.gov.br/',                                               arquivo: 'nfe-sefaz-massa.user.js' },
+    { nome: 'NF-e em Massa',            site: 'SEFAZ-GO',        url: 'https://sefaz.go.gov.br/netaccess/000System/acessoRestrito/',                     arquivo: 'nfe-sefaz-massa.user.js' },
     { nome: 'Guias de DIFAL',           site: 'ARR Economia GO', url: 'https://arr.economia.go.gov.br/arr-www/view/entradaContribuinte.jsf',            arquivo: 'difal-go.user.js' },
     { nome: 'Relatório de Pendências',  site: 'Receita Federal', url: 'https://servicos.receitafederal.gov.br/servico/pendencias/#/analise-pendencias', arquivo: 'receita-relatorio-pendencias.user.js' },
     { nome: 'Cabeçalho do EFD-Reinf',   site: 'e-CAC',           url: 'https://www3.cav.receita.fazenda.gov.br/reinfweb/',                              arquivo: 'reinf-cabecalho.user.js' },
